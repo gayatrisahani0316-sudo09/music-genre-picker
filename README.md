@@ -40,3 +40,12 @@ A simple static web app that showcases a curated list of music genres with track
 ## Notes
 
 This project currently provides a static UI mockup and does not connect to an external music API or streaming service.
+
+## 📊 Live Test Results
+
+## Laptop
+<img width="1917" height="792" alt="image" src="https://github.com/user-attachments/assets/a9cca5d2-9565-4fe8-bd87-58675ec8d576" />
+
+## Mobile
+<img width="942" height="868" alt="image" src="https://github.com/user-attachments/assets/3cb32a6a-c023-4996-a535-3b7612d8ba2d" />
+
